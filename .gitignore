@@ -1,0 +1,20 @@
+# Encoded outputs produced by the script
+*.av1.mp4
+*.hevc.mp4
+
+# Media (don't commit test clips)
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.wmv
+*.mpeg
+*.mpg
+
+# Google Takeout sidecars
+*.supplemental-metadata.json
+
+# Editor / OS cruft
+*~
+*.swp
+.DS_Store
